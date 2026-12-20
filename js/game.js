@@ -3043,6 +3043,7 @@ else if (currentScene === "honeyfallOutcome") {
 
     document.getElementById("honeyfallBackground").style.opacity = "0";
 document.getElementById("treeBackground").style.opacity = "1";
+console.log("TREE CHECK:", document.getElementById("treeBackground").style.opacity);
 
     currentScene = "thirdDay";
 
