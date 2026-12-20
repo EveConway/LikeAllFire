@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chapter One | The Reaping</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/game.css">
+</head>
+
+<body>
+    
+
+    <video id="gameBackground" class="fire-background" autoplay muted loop playsinline>
+    <source src="../assets/videos/Rain-background.mp4" type="video/mp4">
+</video>
+
+<div id="capitolBackground"></div>
+<div id="cinnaBackground"></div>
+<div id="interviewBackground"></div>
+<div id="launchroomBackground"></div>
+<div id="cornucopiaBackground"></div>
+<div id="forestBackground"></div>
+<div id="streamBackground"></div>
+<div id="honeyfallBackground"></div>
+<div id="treeBackground"></div>
+<div id="careersBackground"></div>
+<div id="catoBackground"></div>
+<div id="caveBackground"></div>
+<div id="starsBackground"></div>
+
+<video id="flameBackground" autoplay muted loop playsinline>
+    <source src="../assets/videos/fire-background.mp4" type="video/mp4">
+</video>
+
+    <main class="game-intro">
+
+       <div id="storyContent">
+
+    <p class="chapter-label">LIKEALLFIRE · CHAPTER ONE</p>
+
+    <h1>THE REAPING</h1>
+
+    <div class="gold-divider"></div>
+
+            <p class="story-text">
+                The morning of the reaping falls under a cold grey sky.
+                <br><br>
+                Coastal winds cut sharply like razors. Waves crash against the harbour wall,
+                and the familiar scent of salt in the air is strangely bitter today.
+                <br><br>
+                Across District 4, the streets are eerily quiet.
+                Every family knows what is coming.
+                <br><br>
+                Today, two names will be drawn.
+                And one of them could change everything.
+            </p>
+        </div>    
+
+        <p class="story-prompt" id="namePrompt">
+            Before the ceremony begins, what shall we call you?
+        </p>
+
+        <input
+            type="text"
+            id="playerName"
+            placeholder="Enter your name..."
+            maxlength="24"
+        >
+
+        <button id="continueButton">CONTINUE</button>
+
+    </main>
+
+    
+    <script src="../js/game.js"></script>
+</body>
+</html>

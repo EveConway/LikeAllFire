@@ -1,0 +1,354 @@
+
+/* CHAPTER ONE - GAME PAGE */
+
+.game-intro {
+    max-width: 850px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.chapter-label {
+    color: #A98236;
+    letter-spacing: 4px;
+    font-size: 0.85rem;
+}
+
+.game-intro h1 {
+    color: #A98236;
+    letter-spacing: 6px;
+    text-align: center;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+.gold-divider {
+    width: 100px;
+    height: 1px;
+    background: #A98236;
+    margin: 25px auto;
+}
+
+.story-text {
+    max-width: 680px;
+    margin: 30px auto;
+    color: #ffffff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+    font-size: 1.1rem;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.story-prompt {
+    color: #A98236;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.game-intro input#playerName {
+    display: block;
+    width: 280px;
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 14px;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.85);
+    border: 1px solid #A98236;
+    color: #ffffff;
+    font-size: 1rem;
+    text-align: center;
+    outline: none;
+}
+
+.game-intro input#playerName:focus {
+    border-color: #D0AD68;
+    box-shadow: 0 0 10px rgba(169, 130, 54, 0.2);
+}
+
+.game-intro button {
+    margin: 25px auto;
+}
+
+/* CAPITOL BACKGROUND */
+
+#capitolBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/Capitol-background.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* WEAPON SELECTION */
+
+.weapon-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    max-width: 650px;
+    margin: 35px auto;
+}
+
+.weapon-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    min-height: 95px;
+    padding: 18px;
+    background: rgba(0, 0, 0, 0.85);
+    border: 1px solid #A98236;
+    color: #A98236;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.weapon-button span {
+    margin-top: 10px;
+    color: #e0d8c8;
+    font-size: 0.8rem;
+    letter-spacing: 0;
+}
+
+.weapon-button:hover {
+    background: #A98236;
+    color: #111;
+    transform: translateY(-3px);
+}
+
+.weapon-button:hover span {
+    color: #111;
+}
+
+
+/* CINNA'S PREPARATION ROOM BACKGROUND */
+
+#cinnaBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/Cinna-room.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -2;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* CAESAR'S INTERVIEW ROOM BACKGROUND */
+
+#interviewBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/interviewBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -2;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* LAUNCH ROOM BACKGROUND */
+
+#launchroomBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/launchroomBackground.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -2;
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+/* EVE'S GOLDEN INSCRIPTION */
+
+.eve-inscription {
+    font-family: "Palace Script MT", "URW Chancery L", cursive;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: normal;
+    text-align: center;
+    color: #d9ad50;
+    letter-spacing: 1px;
+    text-shadow:
+        0 0 3px #f7df9b,
+        0 0 8px rgba(218, 172, 75, 0.65),
+        0 0 15px rgba(218, 172, 75, 0.35);
+    margin: 25px auto;
+    line-height: 1.4;
+}
+
+
+/* ARENA — CORNUCOPIA BACKGROUND */
+#cornucopiaBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/Cornucopia.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+/* ARENA — FOREST BACKGROUND */
+#forestBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/forestBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+/* ARENA — STREAM BACKGROUND */
+#streamBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/streamBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+/* ARENA — HONEYFALL BACKGROUND */
+#honeyfallBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/honeyfallBackground.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+/* ARENA — TREE BACKGROUND */
+#treeBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/TreeBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+
+/* ARENA — CAREERS BACKGROUND */
+#careersBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/careersBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+/* ARENA — CATO BACKGROUND */
+#catoBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/catoBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+}
+
+
+/* ARENA — CAVE BACKGROUND */
+#caveBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/caveBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ARENA — STARS BACKGROUND */
+#starsBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../assets/images/starBackground.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 1s ease;
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* FINAL PAGE — MOVING FIRE BACKGROUND */
+#flameBackground {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease;
+    z-index: -1;
+    pointer-events: none;
+}
