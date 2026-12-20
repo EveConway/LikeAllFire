@@ -14,6 +14,20 @@ const nameInput = document.getElementById("playerName");
 const continueButton = document.getElementById("continueButton");
 const storyContent = document.getElementById("storyContent");
 
+// CHECK THAT ALL GAME BACKGROUNDS EXIST
+[
+    "forestBackground",
+    "streamBackground",
+    "honeyfallBackground",
+    "treeBackground",
+    "careersBackground",
+    "catoBackground",
+    "caveBackground",
+    "starsBackground"
+].forEach(id => {
+    console.log(id, document.getElementById(id));
+});
+
 // Track the current scene
 let currentScene = "reaping";
 
@@ -4837,7 +4851,7 @@ document.getElementById("treeBackground").style.opacity = "1";
 
 
 
-// SCENE — THE HIDEOUT
+        // SCENE — THE HIDEOUT
         else if (currentScene === "catoAftermath") {
 
             document.getElementById("treeBackground").style.opacity = "0";
@@ -4937,9 +4951,14 @@ document.getElementById("treeBackground").style.opacity = "1";
 // SCENE — THE FALLEN
         else if (currentScene === "hideout") {
 
-            document.getElementById("caveBackground").style.opacity = "0";
-            document.getElementById("starBackground").style.opacity = "1";
+           const cave = document.getElementById("caveBackground");
+            const stars = document.getElementById("starsBackground");
 
+            console.log("Cave background:", cave);
+            console.log("Stars background:", stars);
+
+            if (cave) cave.style.opacity = "0";
+            if (stars) stars.style.opacity = "1";
             currentScene = "fallenTributes";
 
             storyContent.innerHTML = `
